@@ -1,4 +1,5 @@
 <img src="https://user-images.githubusercontent.com/74038190/226190894-18e959ba-d458-4a94-ac44-790190f2a947.gif" width="100%">
+
 ## :shipit: Hi, I'm Edinei!
  
 **Full-Stack Developer & Technical Support Analyst** from São Miguel do Oeste - SC, Brazil :brazil:
@@ -13,9 +14,11 @@ Curious and detail-oriented, I like to understand how everything works under the
 - :lock: Passionate about **cybersecurity and pentesting**
 - :mortar_board: Computer Science at Unoesc (on pause, resuming soon)
 - :heart: Coffee :coffee: and games :video_game:
+
 ![](https://komarev.com/ghpvc/?username=EdineiMZ&label=PROFILE+VIEWS&color=0e75b6&style=flat)
  
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
 ### :hammer_and_wrench: Tech Stack
  
 **Backend**
@@ -61,6 +64,7 @@ Curious and detail-oriented, I like to understand how everything works under the
 ![](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
  
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
 ### :books: Currently Learning
  
 ![](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
@@ -78,17 +82,17 @@ Curious and detail-oriented, I like to understand how everything works under the
 - Keep going deeper into backend architecture, security and AI
 - Contribute more to the community and share what I learn
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
+
 ### :handshake: Let's connect!
  
 [![](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edinei-miguel-zanol-0718b3266)
 [![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edinei.zanol@gmail.com)
 [![](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edinei_zanol/)
-[![](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=5549991943662)
  
 ### :bar_chart: GitHub Stats
  
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=EdineiMZ&custom_title=Stats&show_icons=true&include_all_commits=true&theme=aura_dark)](https://github.com/EdineiMZ)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EdineiMZ&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=EdineiMZ&custom_title=Stats&show_icons=true&include_all_commits=true&hide_rank=true&theme=aura_dark)](https://github.com/EdineiMZ)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=EdineiMZ&layout=compact&theme=aura_dark)](https://github.com/EdineiMZ)
  
 ---
  
