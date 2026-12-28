@@ -95,15 +95,6 @@ I'm a full-stack developer focused on backend. I build systems from the data mod
     </td>
   </tr>
   <tr>
-    <td><b>Security</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Kali%20Linux-21262D?style=flat-square&amp;logo=kalilinux&amp;logoColor=7FA8CF" alt="Kali Linux">
-      <img src="https://img.shields.io/badge/Hack%20The%20Box-21262D?style=flat-square&amp;logo=hackthebox&amp;logoColor=9FEF00" alt="Hack The Box">
-      <img src="https://img.shields.io/badge/TryHackMe-21262D?style=flat-square&amp;logo=tryhackme&amp;logoColor=white" alt="TryHackMe">
-      <img src="https://img.shields.io/badge/HackerOne-21262D?style=flat-square&amp;logo=hackerone&amp;logoColor=white" alt="HackerOne">
-    </td>
-  </tr>
-  <tr>
     <td><b>Tools</b></td>
     <td>
       <img src="https://img.shields.io/badge/Git-21262D?style=flat-square&amp;logo=git&amp;logoColor=F05032" alt="Git">
