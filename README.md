@@ -18,7 +18,7 @@ I'm a full-stack developer focused on backend. I build systems from the data mod
       <a href="https://github.com/EdineiMZ/Moji-Dojo"><img src="assets/moji-dojo.webp" alt="Moji Dojo screenshot" width="100%"></a>
       <h3><a href="https://github.com/EdineiMZ/Moji-Dojo">Moji Dojo</a></h3>
       <p><img src="https://img.shields.io/badge/Open%20source-B8F36B?style=flat-square" alt="Open source"></p>
-      <p>Offline-first app for learning Japanese, with spaced repetition and handwriting checked stroke by stroke. Over 2,000 automated tests.</p>
+      <p>Offline-first app for learning Japanese, with spaced repetition and handwriting checked stroke by stroke. Over 1,200 automated tests.</p>
       <p><sub>React Native · TypeScript · Kotlin · SQLite</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -57,7 +57,7 @@ I'm a full-stack developer focused on backend. I build systems from the data mod
       <img src="https://img.shields.io/badge/Node.js-21262D?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js">
       <img src="https://img.shields.io/badge/TypeScript-21262D?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript">
       <img src="https://img.shields.io/badge/Python-21262D?style=flat-square&amp;logo=python&amp;logoColor=FFD43B" alt="Python">
-      <img src="https://img.shields.io/badge/Drizzle%20ORM-21262D?style=flat-square&amp;logo=drizzle&amp;logoColor=C5F74F" alt="Drizzle ORM">
+      <img src="https://img.shields.io/badge/Prisma-21262D?style=flat-square&amp;logo=prisma&amp;logoColor=white" alt="Prisma">
     </td>
   </tr>
   <tr>
@@ -65,7 +65,6 @@ I'm a full-stack developer focused on backend. I build systems from the data mod
     <td>
       <img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&amp;logo=postgresql&amp;logoColor=6BA4D8" alt="PostgreSQL">
       <img src="https://img.shields.io/badge/Row%20Level%20Security-21262D?style=flat-square" alt="Row Level Security">
-      <img src="https://img.shields.io/badge/PgBouncer-21262D?style=flat-square" alt="PgBouncer">
       <img src="https://img.shields.io/badge/pgvector-21262D?style=flat-square" alt="pgvector">
       <img src="https://img.shields.io/badge/SQLite-21262D?style=flat-square&amp;logo=sqlite&amp;logoColor=5BB3E6" alt="SQLite">
     </td>
