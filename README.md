@@ -34,8 +34,8 @@ I'm a full-stack developer focused on backend. I build systems from the data mod
       <a href="https://edineizanol.dev/#projetos"><img src="assets/ruralpro.webp" alt="RuralPro screenshot" width="100%"></a>
       <h3><a href="https://edineizanol.dev/#projetos">RuralPro</a></h3>
       <p><img src="https://img.shields.io/badge/In%20production%20since%20May%202026-B8F36B?style=flat-square" alt="In production since May 2026"></p>
-      <p>Farm management system built for a client, covering livestock, crops and AI document reading.</p>
-      <p><sub>Node.js · PostgreSQL · PM2</sub></p>
+      <p>Farm management system built for a client, covering finance, inventory, contracts and reports.</p>
+      <p><sub>NestJS · Next.js · PostgreSQL · PM2</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://edineizanol.dev/#projetos"><img src="assets/ciel.webp" alt="CIEL screenshot" width="100%"></a>
